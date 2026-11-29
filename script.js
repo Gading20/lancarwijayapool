@@ -95,7 +95,7 @@
         if (!values[key]) { form.elements[key].setCustomValidity('Mohon isi bidang ini.'); form.elements[key].reportValidity(); return; }
       }
       if (!form.reportValidity()) return;
-      const message = `Halo Bapak Herman, saya ingin konsultasi kolam renang dengan Wijaya Pool.\n\nNama: ${values.nama}\nWhatsApp: ${values.telepon}\nKota lokasi: ${values.kota}\nJenis kolam: ${values.jenis}\nKebutuhan: ${values.pesan || 'Ingin berdiskusi terlebih dahulu.'}\n\nMohon informasi konsultasi dan survei lokasi gratis. Terima kasih.`;
+      const message = `Halo Bapak Herman, saya ingin konsultasi kolam renang dengan Lancarjaya Pool.\n\nNama: ${values.nama}\nWhatsApp: ${values.telepon}\nKota lokasi: ${values.kota}\nJenis kolam: ${values.jenis}\nKebutuhan: ${values.pesan || 'Ingin berdiskusi terlebih dahulu.'}\n\nMohon informasi konsultasi dan survei lokasi gratis. Terima kasih.`;
       const url = new URL('https://wa.me/6281380332211');
       url.searchParams.set('text', message);
       document.querySelector('#form-status').textContent = 'Membuka WhatsApp. Periksa pesan sebelum mengirim.';
