@@ -790,6 +790,7 @@ svg {
 }
 .project img {
   aspect-ratio: 4/3;
+  object-fit: cover;
   transition-property: color, background-color, border-color, opacity, transform, filter;
   transition-timing-function: cubic-bezier(.4, 0, .2, 1);
   transition-duration: 150ms;
@@ -835,6 +836,48 @@ svg {
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 0.12em;
+}
+/* Deret foto pendukung di bawah galeri utama. */
+.gallery-thumbs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 32px;
+}
+@media (min-width: 768px) {
+  .gallery-thumbs {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 36px;
+  }
+}
+.gallery-thumbs button {
+  position: relative;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  border-width: 0;
+  border-radius: 10px;
+  padding: 0;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+.gallery-thumbs img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(.4, 0, .2, 1);
+  transition-duration: 500ms;
+}
+.gallery-thumbs button:hover img {
+  transform: scale(1.035);
+}
+.gallery-thumbs .zoom {
+  bottom: 10px;
+  right: 10px;
+  padding: 9px;
 }
 .gallery-note {
   margin-bottom: 24px;
