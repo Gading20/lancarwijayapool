@@ -323,13 +323,14 @@ svg {
   gap: 10px;
 }
 .logo-mark {
-  width: 34px;
-  height: 40px;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
 }
 @media (min-width: 768px) {
   .logo-mark {
-    width: 37px;
-    height: 42px;
+    width: 40px;
+    height: 40px;
   }
 }
 .logo-name {
@@ -1398,7 +1399,7 @@ svg {
   font-size: 12px;
   font-weight: 700;
 }
-.footer p, .footer address, .footer a:not(.logo), .footer span {
+.footer p, .footer address, .footer a:not(.logo), .footer span:not(.logo-name) {
   font-size: 12px;
   font-style: normal;
   line-height: 1.9;
