@@ -4,8 +4,8 @@ Static one-page marketing site. No build step, no package manager, no framework.
 
 ## Toolchain and deploy
 - Tailwind loads from CDN (`https://cdn.tailwindcss.com`) with `tailwind.config` inline in `index.html`. Utility classes in HTML; base and components in `styles.css`. No `package.json`, `tailwind.config.js`, or build script exists — do not add one for ordinary edits.
-- Tailwind CDN preflight overrides headings and links. `styles.css` prefixes `body` on `h3` and `a` to win without depending on load order. Keep those prefixes.
-- Deploy target: GitHub Pages `https://gading20.github.io/lancarjayapool/`. Remote `github.com/Gading20/lancarjayapool.git`, branch `main`. No CI or deploy workflow in repo. JSON-LD `logo` hardcodes the Pages URL — update it if the URL changes.
+- Tailwind CDN preflight overrides headings and `small`. `styles.css` prefixes `body` on `h1/h2/h3` and `small` to win without depending on load order. Keep those prefixes.
+- Live site: `https://lancarjayapool.web.id/` (custom domain) served by GitHub Pages from `github.com/Gading20/lancarjayapool.git`, branch `main`. `CNAME` pins the domain. No CI or deploy workflow in repo. Canonical, `og:url`, and JSON-LD `logo` hardcode the domain — update all if it changes. DNS lives at Sumopod, outside this repo.
 
 ## Content conventions
 - `DESIGN.md` is the visual spec (Poppins/JetBrains Mono, sky blue/orange/navy palette, 12/24/36 radii, asymmetric grids). Its travel copy and PT-BR tone are not used; content stays Indonesian pool-contractor copy. Palette/fonts are duplicated in `styles.css` `:root`, the inline `tailwind.config`, and `meta theme-color` — update all three together.
