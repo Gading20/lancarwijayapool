@@ -923,11 +923,12 @@ svg {
 
 .case-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(12, minmax(0, 1fr));
   gap: 24px;
 }
 
 .case-grid figure {
+  grid-column: span 6;
   align-self: start;
   overflow: hidden;
   border-radius: var(--radius-sm);
@@ -938,12 +939,21 @@ svg {
   margin-top: 32px;
 }
 
-.case-grid img {
-  aspect-ratio: 4 / 3;
+.case-grid figure:nth-child(3) {
+  grid-column: span 5;
 }
 
-.case-grid figure:last-child img {
-  aspect-ratio: 4 / 5;
+.case-grid figure:nth-child(4) {
+  grid-column: span 3;
+}
+
+.case-grid figure:nth-child(5) {
+  grid-column: span 4;
+}
+
+.case-grid img {
+  height: auto;
+  aspect-ratio: 4 / 3;
 }
 
 .photo-tag {
@@ -978,6 +988,10 @@ svg {
 @media (max-width: 767.98px) {
   .case-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .case-grid figure, .case-grid figure:nth-child(n) {
+    grid-column: span 1;
   }
 
   .case-grid figure:nth-child(even) {
