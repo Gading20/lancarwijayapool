@@ -9,7 +9,7 @@ Static one-page marketing site. Only `index.html`, `styles.css`, `script.js`; ed
 
 ## Content and assets
 - `DESIGN.md` is the visual spec (Poppins/JetBrains Mono, sky blue/orange/navy, radii 12/24/36, asymmetric grids). Its travel/PT-BR prose is unused; copy stays Indonesian pool-contractor copy. Palette/fonts are duplicated in `styles.css :root`, inline `tailwind.config`, and `meta theme-color` (primary) — update together.
-- Display brand is "Lancarwijaya Pool" (renamed from "Lancarjaya Pool"; `assets/logo/logo.png` wordmark regenerated to match). Domain is `lancarwijayapool.web.id` in `CNAME`, canonical, `og:url`, and JSON-LD `logo` — keep in sync. The legal name `PT Lancarjaya Pool Indonesia` and repo URL `github.com/Gading20/lancarjayapool.git` intentionally keep the old spelling — don't "fix" them without asking.
+- Display brand is "Lancarwijaya Pool" (renamed from "Lancarjaya Pool"; `assets/logo/logo.png` wordmark regenerated to match). Domain is `lancarwijayapool.web.id` in `CNAME`, canonical, `og:url`, and JSON-LD `logo` — keep in sync. The legal name is `PT Lancarwijaya Pool Indonesia`. The repo URL `github.com/Gading20/lancarjayapool.git` intentionally keeps the old spelling — don't "fix" it without asking.
 - No `[GANTI]` markers; don't reintroduce them. Testimonial text ("Isi ulasan pelanggan…"), some `href="#"` links, and "Unduh company profile" are deliberate placeholders — don't invent quotes, names, projects, or destinations for them.
 - Stock photos (Unsplash/Pexels) are labeled "Foto referensi · bukan dokumentasi". Real project photos are `assets/kolam-*.jpg`; logos in `assets/logo/` (SVG + PNG).
 - `dokumen/` holds raw WhatsApp photos, gitignored on purpose ("sumber lokal, tidak ikut dipublikasi"). Never commit or publish them.
