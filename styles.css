@@ -1,5 +1,5 @@
 /* ============================================================
-   styles.css — Lancarjaya Pool
+   styles.css — Lancarwijaya Pool
    Sistem visual mengikuti DESIGN.md:
    Poppins + JetBrains Mono, palet sky blue / orange / navy,
    radius 12/24/36, grid asimetris, animasi transform + opacity.
@@ -581,29 +581,59 @@ svg {
 /* --- Tentang dan layanan ----------------------------------- */
 .about {
   display: grid;
-  gap: 32px;
-  align-items: center;
+  gap: clamp(24px, 4vw, 40px);
 }
 
-.about-photo {
-  overflow: hidden;
+/* Tanpa foto: tiga pertanyaan dari copy menjadi elemen visual. */
+.about-questions {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.about-question {
+  grid-column: span 4;
+  padding: clamp(20px, 3vw, 28px);
   border: var(--border-soft);
-  border-radius: var(--radius-md);
+  border-top: 2px solid var(--primary);
+  border-radius: var(--radius-sm);
   background: var(--tertiary);
   box-shadow: var(--shadow-card);
 }
 
-.about-photo img {
-  aspect-ratio: 4 / 3;
+.about-question:nth-child(1) {
+  grid-column: span 5;
 }
 
-.about-photo figcaption {
-  padding: 12px 16px;
-  color: var(--neutral);
+.about-question:nth-child(2) {
+  grid-column: span 4;
+}
+
+.about-question:nth-child(3) {
+  grid-column: span 3;
+}
+
+.about-question > span {
+  display: block;
+  color: var(--secondary);
   font-family: 'JetBrains Mono', ui-monospace, monospace;
-  font-size: 0.625rem;
-  letter-spacing: 0.06em;
-  opacity: 0.7;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.about-question p {
+  margin-top: 10px;
+  color: var(--neutral);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.about-body {
+  max-width: 52rem;
+  padding-left: clamp(0px, 3vw, 28px);
+  border-left: 2px solid var(--primary);
 }
 
 .service-layout {
@@ -612,8 +642,19 @@ svg {
 }
 
 @media (min-width: 1024px) {
-  .about, .service-layout {
+  .service-layout {
     grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .about-question, .about-question:nth-child(n) {
+    grid-column: span 12;
+  }
+
+  .about-body {
+    padding-left: 0;
+    border-left: 0;
   }
 }
 
@@ -671,26 +712,29 @@ svg {
   display: grid;
   grid-template-columns: 44px minmax(0, 1fr) 24px;
   align-items: start;
-  gap: 16px;
-  padding: 24px;
+  gap: 20px;
+  padding: clamp(24px, 3vw, 32px);
   border: var(--border-soft);
   border-radius: var(--radius-sm);
   background: var(--tertiary);
   box-shadow: var(--shadow-card);
-  transition: transform 200ms var(--ease);
+  transition: transform 200ms var(--ease), box-shadow 200ms var(--ease);
 }
 
 .service-row:hover {
   transform: translateY(-2px);
+  box-shadow: var(--shadow-lift);
 }
 
 .service-row .service-number {
+  padding-top: 3px;
   color: var(--primary);
 }
 
 .service-row p {
-  margin-top: 6px;
+  margin-top: 8px;
   font-size: 0.875rem;
+  line-height: 1.6;
   opacity: 0.8;
 }
 
@@ -884,6 +928,7 @@ svg {
 }
 
 .case-grid figure {
+  align-self: start;
   overflow: hidden;
   border-radius: var(--radius-sm);
   background: var(--surface);
@@ -1313,6 +1358,7 @@ svg {
 @media (min-width: 1024px) {
   .contact-grid {
     grid-template-columns: 5fr 7fr;
+    align-items: center;
   }
 }
 
