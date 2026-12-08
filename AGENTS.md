@@ -14,7 +14,7 @@ Static one-page marketing site. Only `index.html`, `styles.css`, `script.js`; ed
 - Stock photos (Unsplash/Pexels) are labeled "Foto referensi · bukan dokumentasi". Real project photos are `assets/kolam-*.jpg`; logos in `assets/logo/` (SVG + PNG).
 - `dokumen/` holds raw WhatsApp photos, gitignored on purpose ("sumber lokal, tidak ikut dipublikasi"). Never commit or publish them.
 - "30+ tahun" and "garansi 7 tahun" came from trijayapool.com (noted in HTML comments) — verify before treating as fact.
-- Primary contact/WhatsApp number is `+62 821-1393-3301`: digits `6282113933301` in `script.js`, `wa.me`/`tel:` links, and JSON-LD `telephone`; displayed as `0821-1393-3301`. Change all together. The fax/landline (`+622178837733` / `021-7883-7733`) is a separate line.
+- Primary contact/WhatsApp number is `+62 821-1393-3301`: digits `6282113933301` in `script.js`, `wa.me`/`tel:` links, and JSON-LD `telephone`; displayed as `0821-1393-3301`. Change all together. Email `lancarwijayapool@gmail.com` appears in the footer `mailto:` link and JSON-LD `email`; the old office landline/fax was removed.
 
 ## Markup ↔ JS coupling
 `script.js` queries fixed hooks; renaming or removing them silently breaks behavior:
